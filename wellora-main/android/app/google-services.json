@@ -1,0 +1,35 @@
+{
+  "##INSTRUCTIONS##": "REPLACE THIS FILE with your real google-services.json from Firebase Console",
+  "##STEPS##": [
+    "1. Go to https://console.firebase.google.com",
+    "2. Create project named 'Wellora'",
+    "3. Add Android app with package name: com.wellora.app",
+    "4. Download google-services.json",
+    "5. Replace this file with the downloaded one",
+    "6. Enable Email/Password in Authentication",
+    "7. Create Firestore database (start in test mode)",
+    "8. Run: flutter pub get && flutter run"
+  ],
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "YOUR_PROJECT_ID",
+    "storage_bucket": "YOUR_PROJECT_ID.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:YOUR_PROJECT_NUMBER:android:YOUR_APP_ID",
+        "android_client_info": {
+          "package_name": "com.wellora.app"
+        }
+      },
+      "api_key": [{"current_key": "YOUR_API_KEY"}],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
